@@ -1,0 +1,1 @@
+# Veritabanı Tasarımı\n\nER diyagramı ve tablo açıklamaları burada belgelenecektir.\n

@@ -40,3 +40,26 @@ Veritabanı Tabloları
 * Teslimatlar
 * Bakimlar
 * Yakit Kayitlari
+# Tır Filo ve Sefer Takip Yönetim Sistemi
+
+## Proje Hakkında
+Lojistik firmalarının tır araçlarını, sürücülerini, yüklerini ve seferlerini web tabanlı bir sistem üzerinden yönetmesini amaçlayan dönem projesidir.
+
+## Planlanan Modüller
+- Tır ve sürücü yönetimi
+- Sefer ve yük yönetimi
+- Gönderici ve alıcı kayıtları
+- Rota ve durak takibi
+- Konum geçmişi
+- Teslimat takibi
+- Bakım ve yakıt kayıtları
+
+## Proje Yapısı
+- `frontend/`: Web kullanıcı arayüzü
+- `backend/`: Sunucu tarafı uygulama ve API
+- `database/`: Veritabanı betikleri, örnek veriler ve diyagramlar
+- `docs/`: Proje dokümantasyonu
+- `tests/`: Test dosyaları
+
+## Teknolojiler
+Kullanılacak frontend, backend ve veritabanı teknolojileri proje geliştirme aşamasında kesinleştirilecektir.

@@ -1,0 +1,1 @@
+# Gereksinimler\n\nFonksiyonel ve teknik gereksinimler burada listelenecektir.\n

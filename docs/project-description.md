@@ -1,0 +1,1 @@
+# Proje Açıklaması\n\nProjenin kapsamı ve amacı burada ayrıntılandırılacaktır.\n
